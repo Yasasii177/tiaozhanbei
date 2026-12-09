@@ -1,0 +1,33 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.playwright-mcp/
+results/
+.DS_Store
+.env.local
+v1/
+v1.zip
+
+# Local datasets and evaluation tooling
+apex_2025/
+hmmt_2026/
+omni_math/
+api_chat.py
+eval_apex.py
+eval_omni_math.py
+eval_112.py
+eval_112*.json
+eval_log_*.log
+agent_harness.py
+fact_ledger.py
+/test_*.py
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local debugging artifacts
+.dbg/
+debug-*.md
